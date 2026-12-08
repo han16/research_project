@@ -438,10 +438,10 @@ changes </a>
 <div id="strongRMarkdownfilestronguncommittedchanges"
 class="panel-collapse collapse">
 <div class="panel-body">
-<p>The R Markdown is untracked by Git. To know which version of the R
-Markdown file created these results, you’ll want to first commit it to
-the Git repo. If you’re still working on the analysis, you can ignore
-this warning. When you’re finished, you can run
+<p>The R Markdown file has unstaged changes. To know which version of
+the R Markdown file created these results, you’ll want to first commit
+it to the Git repo. If you’re still working on the analysis, you can
+ignore this warning. When you’re finished, you can run
 <code>wflow_publish</code> to commit the R Markdown file and build the
 HTML.</p>
 </div>
@@ -534,15 +534,15 @@ project makes it easier to run your code on other machines.</p>
 <div class="panel panel-default">
 <div class="panel-heading">
 <p class="panel-title">
-<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongRepositoryversionstrongahrefhttpsgithubcomhan16researchprojecttreebe3d9f855f7dde3f8dcfeb2ce326d5ed08a0962ftargetblankbe3d9f8a">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongRepositoryversionstrongahrefhttpsgithubcomhan16researchprojecttree12e05a910b209bbe72b27d19c78adb373cff11aatargetblank12e05a9a">
 <span class="glyphicon glyphicon-ok text-success"
 aria-hidden="true"></span> <strong>Repository version:</strong>
-<a href="https://github.com/han16/research_project/tree/be3d9f855f7dde3f8dcfeb2ce326d5ed08a0962f" target="_blank">be3d9f8</a>
+<a href="https://github.com/han16/research_project/tree/12e05a910b209bbe72b27d19c78adb373cff11aa" target="_blank">12e05a9</a>
 </a>
 </p>
 </div>
 <div
-id="strongRepositoryversionstrongahrefhttpsgithubcomhan16researchprojecttreebe3d9f855f7dde3f8dcfeb2ce326d5ed08a0962ftargetblankbe3d9f8a"
+id="strongRepositoryversionstrongahrefhttpsgithubcomhan16researchprojecttree12e05a910b209bbe72b27d19c78adb373cff11aatargetblank12e05a9a"
 class="panel-collapse collapse">
 <div class="panel-body">
 <p>
@@ -552,7 +552,7 @@ reproducibility.
 </p>
 <p>
 The results in this page were generated with repository version
-<a href="https://github.com/han16/research_project/tree/be3d9f855f7dde3f8dcfeb2ce326d5ed08a0962f" target="_blank">be3d9f8</a>.
+<a href="https://github.com/han16/research_project/tree/12e05a910b209bbe72b27d19c78adb373cff11aa" target="_blank">12e05a9</a>.
 See the <em>Past versions</em> tab to see a history of the changes made
 to the R Markdown and HTML files.
 </p>
@@ -566,11 +566,8 @@ depends on. Below is the status of the Git repository when the results
 were generated:
 </p>
 <pre><code>
-Untracked files:
-    Untracked:  analysis/2026_12_sample_size.Rmd
-
 Unstaged changes:
-    Modified:   analysis/index.Rmd
+    Modified:   analysis/2026_12_sample_size.Rmd
 
 </code></pre>
 <p>
@@ -586,9 +583,72 @@ have uncommitted changes.
 </div>
 <div id="versions" class="tab-pane fade">
 <p>
-There are no past versions. Publish this analysis with
-<code>wflow_publish()</code> to start tracking its development.
+These are the previous versions of the repository in which changes were
+made to the R Markdown (<code>analysis/2026_12_sample_size.Rmd</code>)
+and HTML (<code>docs/2026_12_sample_size.html</code>) files. If you’ve
+configured a remote Git repository (see <code>?wflow_git_remote</code>),
+click on the hyperlinks in the table below to view the files as they
+were in that past version.
 </p>
+<div class="table-responsive">
+<table class="table table-condensed table-hover">
+<thead>
+<tr>
+<th>
+File
+</th>
+<th>
+Version
+</th>
+<th>
+Author
+</th>
+<th>
+Date
+</th>
+<th>
+Message
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Rmd
+</td>
+<td>
+<a href="https://github.com/han16/research_project/blob/12e05a910b209bbe72b27d19c78adb373cff11aa/analysis/2026_12_sample_size.Rmd" target="_blank">12e05a9</a>
+</td>
+<td>
+han16
+</td>
+<td>
+2026-12-08
+</td>
+<td>
+12/8/2026
+</td>
+</tr>
+<tr>
+<td>
+html
+</td>
+<td>
+<a href="https://rawcdn.githack.com/han16/research_project/12e05a910b209bbe72b27d19c78adb373cff11aa/docs/2026_12_sample_size.html" target="_blank">12e05a9</a>
+</td>
+<td>
+han16
+</td>
+<td>
+2026-12-08
+</td>
+<td>
+12/8/2026
+</td>
+</tr>
+</tbody>
+</table>
+</div>
 <hr>
 </div>
 </div>
@@ -598,18 +658,22 @@ There are no past versions. Publish this analysis with
 <pre class="r"><code>delta=2.45-0.93
 sd=mean(c(2.716, 0.580))
 power=c(0.8, 0.9)
-power.t.test(delta = delta, sd=sd, sig.level = 0.05, power=0.8)</code></pre>
+power.t.test(delta = delta, sd=sd, sig.level = 0.05, power=0.9)</code></pre>
 <pre><code>
      Two-sample t test power calculation 
 
-              n = 19.46164
+              n = 25.7027
           delta = 1.52
              sd = 1.648
       sig.level = 0.05
-          power = 0.8
+          power = 0.9
     alternative = two.sided
 
 NOTE: n is number in *each* group</code></pre>
+<ul>
+<li>20 samples are needed in each group with power=80% and 26 with the
+power of 90%.</li>
+</ul>
 </div>
 <div id="pain-experience-after-sequential-surgery"
 class="section level2">
@@ -655,8 +719,8 @@ loaded via a namespace (and not attached):
 [21] cachem_1.1.0      stringi_1.8.9     httpuv_1.6.17     xfun_0.61        
 [25] fs_2.1.0          sass_0.4.10       otel_0.2.0        cli_3.6.6        
 [29] magrittr_2.0.5    digest_0.6.39     rstudioapi_0.19.0 lifecycle_1.0.5  
-[33] vctrs_0.7.3       evaluate_1.0.5    glue_1.8.1        rmarkdown_2.32   
-[37] tools_4.6.1       pkgconfig_2.0.3   htmltools_0.5.9  </code></pre>
+[33] vctrs_0.7.3       evaluate_1.0.5    glue_1.8.1        whisker_0.4.1    
+[37] rmarkdown_2.32    tools_4.6.1       pkgconfig_2.0.3   htmltools_0.5.9  </code></pre>
 </div>
 </div>
 </div>
