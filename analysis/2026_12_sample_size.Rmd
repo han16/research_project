@@ -1,0 +1,34 @@
+---
+title: "sample size calculation"
+output:
+  workflowr::wflow_html:
+    code_folding: hide
+    toc: true
+date: "2026-12-08"
+---
+
+
+```{r, echo=F, message=F, warning=F, results=F}
+library(irr)
+library(dplyr)
+library(purrr)
+library(tidyr)
+
+```
+
+
+
+## 1. Psychosocial determinants of pain
+
+
+
+```{r, message=F, warning=F}
+delta=2.45-0.93
+sd=mean(c(2.716, 0.580))
+power=c(0.8, 0.9)
+power.t.test(delta = delta, sd=sd, sig.level = 0.05, power=0.8)
+```
+
+
+## 2. Pain experience after sequential surgery
+

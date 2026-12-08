@@ -9,3 +9,6 @@ editor_options:
 ---
 
 Welcome to my research website.
+
+
+1. [sample size calculation](2026_12_sample_size.html)
