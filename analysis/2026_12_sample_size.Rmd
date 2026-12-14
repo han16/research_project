@@ -22,6 +22,9 @@ library(tidyr)
 
 
 
+### without predictors, two sample t test 
+
+
 ```{r, message=F, warning=F}
 delta=2.45-0.93
 sd=mean(c(2.716, 0.580))
@@ -29,6 +32,14 @@ power=c(0.8, 0.9)
 power.t.test(delta = delta, sd=sd, sig.level = 0.05, power=0.9)
 ```
 * 20 samples are needed in each group with power=80% and 26 with the power of 90%. 
+
+
+
+### two groups with 4-6 predictors
+
+* in general, each predictor will need 10 samples on average to have enough power in regression analysis, therefore, 4-6 determinants will need 40-60 individuals totally. 
+
+
 
 
 
