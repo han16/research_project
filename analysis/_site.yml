@@ -1,18 +1,18 @@
-name: research_project
+name: 
 output_dir: ../docs
 navbar:
-  title: research_project
+  title: 
   left:
   - text: Home
     href: index.html
-  - text: About
-    href: about.html
-  - text: License
-    href: license.html
+  - text: sample size calculation
+    href: 2026_12_sample_size.html
+  - text: 
+    href: 
   right:
   - icon: fab fa-github
-    text: Source code
-    href: https://github.com/han16/research_project
+    text: 
+    href: 
 output:
   workflowr::wflow_html:
     toc: yes
