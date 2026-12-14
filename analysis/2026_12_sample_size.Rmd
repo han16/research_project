@@ -37,6 +37,9 @@ power.t.test(delta = delta, sd=sd, sig.level = 0.05, power=0.9)
 
 ### two groups with 4-6 predictors
 
+
+$$pain=\beta_0+\beta_1Pred_1+\beta_2Pred_2+\cdots+\beta_kPred_k$$
+
 * in general, each predictor will need 10 samples on average to have enough power in regression analysis, therefore, 4-6 determinants will need 40-60 individuals totally. 
 
 
